@@ -6,13 +6,15 @@
   <title>Pranav Ghorpade</title>
   <meta name="description" content="Pranav Ghorpade — PhD student in computer science at the University of Sydney, working on formal methods for distributed systems." />
 
-  <!-- Social preview (shown when the link is shared on Slack, X, etc.).
-       Uncomment and set the URL/image once your final domain is live. -->
+  <!-- Social preview (shown when the link is shared on Slack, LinkedIn, X, WhatsApp, etc.) -->
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Pranav Ghorpade" />
   <meta property="og:description" content="PhD student in computer science at the University of Sydney, working on formal methods for distributed systems." />
-  <!-- <meta property="og:url" content="https://YOURDOMAIN/" /> -->
-  <!-- <meta property="og:image" content="https://YOURDOMAIN/profile.jpg" /> -->
+  <meta property="og:url" content="https://pranavg5526.github.io/" />
+  <meta property="og:image" content="https://pranavg5526.github.io/profile.jpg" />
+  <meta property="og:image:width" content="438" />
+  <meta property="og:image:height" content="423" />
+  <meta property="og:image:alt" content="Portrait of Pranav Ghorpade" />
   <meta name="twitter:card" content="summary" />
 
   <!-- Favicon: monogram, drawn inline so there is no extra request -->
@@ -46,28 +48,29 @@
   <a class="skip-link" href="#about">Skip to content</a>
 
   <header class="site-header" id="top">
-    <nav class="nav" aria-label="Primary">
-      <a class="nav-brand" href="#top">Pranav&nbsp;Ghorpade</a>
-      <div class="nav-links">
-        <a href="#about">About</a>
-        <a href="#news">News</a>
-        <a href="#research">Research</a>
-        <a href="#teaching">Teaching</a>
-        <a href="experience.html">Experience</a>
-      </div>
-      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch colour theme">
+    <div class="nav">
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch colour theme" title="Light / dark mode">
         <span class="theme-toggle-icon" aria-hidden="true"></span>
       </button>
-    </nav>
+    </div>
   </header>
 
   <main class="container">
 
     <!-- ABOUT ---------------------------------------------------------- -->
     <section class="about" id="about" tabindex="-1">
+      <p class="eyebrow">University of Sydney</p>
+      <h1 class="name">Pranav Ghorpade</h1>
+
+      <figure class="about-photo">
+        <picture>
+          <source srcset="profile.webp" type="image/webp" />
+          <img src="profile.jpg" width="438" height="423"
+               alt="Portrait of Pranav Ghorpade" loading="eager" decoding="async" />
+        </picture>
+      </figure>
+
       <div class="about-text">
-        <p class="eyebrow">University of Sydney</p>
-        <h1 class="name">Pranav Ghorpade</h1>
         <div class="bio">
           <p>
             I am a PhD student in computer science at the University of Sydney,
@@ -90,19 +93,15 @@
             <dd><a href="mailto:pranav.ghorpade@sydney.edu.au">pranav.ghorpade@sydney.edu.au</a></dd>
           </div>
           <div class="contact-row">
+            <dt>Links</dt>
+            <dd><a href="https://dblp.org/pid/346/6595.html" target="_blank" rel="noopener"><span class="icon-dblp" aria-hidden="true"></span>DBLP</a></dd>
+          </div>
+          <div class="contact-row">
             <dt>Address</dt>
             <dd>4W35, Building J12, The University of Sydney, NSW 2008, Australia</dd>
           </div>
         </dl>
       </div>
-
-      <figure class="about-photo">
-        <picture>
-          <source srcset="profile.webp" type="image/webp" />
-          <img src="profile.jpg" width="438" height="423"
-               alt="Portrait of Pranav Ghorpade" loading="eager" decoding="async" />
-        </picture>
-      </figure>
     </section>
 
     <!-- NEWS ----------------------------------------------------------- -->
@@ -184,15 +183,15 @@
             <p class="pub-authors">Nathalie Bertrand, <u>Pranav Ghorpade</u>, Senthil Rajasekaran, Sasha Rubin, Moshe Vardi</p>
             <p class="pub-venue meta">Preprint</p>
             <p class="pub-links">
-              <a href="https://arxiv.org/abs/2609.03670" target="_blank" rel="noopener">PDF</a>
+              <a href="https://arxiv.org/pdf/2609.03670" target="_blank" rel="noopener">Paper</a>
             </p>
           </li>
         <li class="pub">
             <h3 class="pub-title">Categorizer Automata for Discounted-Sum Payoffs</h3>
             <p class="pub-authors">Nathalie Bertrand, <u>Pranav Ghorpade</u>, Senthil Rajasekaran, Sasha Rubin, Moshe Vardi</p>
-            <p class="pub-venue meta">AAAI 2027 (to appear) </p>
+            <p class="pub-venue meta">AAAI 2027 (to appear)</p>
             <p class="pub-links">
-              <a href="https://arxiv.org/abs/2608.26763" target="_blank" rel="noopener">PDF</a>
+              <a href="https://arxiv.org/pdf/2608.26763" target="_blank" rel="noopener">Paper</a>
             </p>
           </li>
           <li class="pub">
@@ -202,7 +201,7 @@
           <p class="pub-links">
             <!-- NOTE: removed PDF link — it pointed to arXiv 2407.02167, which is the
                  DAG-consensus paper, NOT this one. Add the correct arXiv/PDF link here. -->
-              <a href="https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CONCUR.2026.20" target="_blank" rel="noopener">PDF</a>
+              <a href="https://drops.dagstuhl.de/storage/00lipics/lipics-vol391-concur2026/LIPIcs.CONCUR.2026.20/LIPIcs.CONCUR.2026.20.pdf" target="_blank" rel="noopener">Paper</a>
             <a href="https://github.com/pranavg5526/Parameterized-Verification-of-Round-Based-Distributed-Algorithms" target="_blank" rel="noopener">GitHub</a>
             <a href="CONCUR26slides.pdf" target="_blank" rel="noopener">Slides</a>
             <!--<a href="https://github.com/pranavg5526/Reusable-Formal-Verification-of-DAG-based-Consensus" target="_blank" rel="noopener">Code</a>
@@ -214,7 +213,7 @@
           <p class="pub-authors">Nathalie Bertrand, <u>Pranav Ghorpade</u>, Sasha Rubin, Bernhard Scholz, Pavle Subotić</p>
           <p class="pub-venue meta">NFM 2025</p>
           <p class="pub-links">
-            <a href="https://arxiv.org/pdf/2407.02167" target="_blank" rel="noopener">PDF</a>
+            <a href="https://arxiv.org/pdf/2407.02167" target="_blank" rel="noopener">Paper</a>
             <a href="https://github.com/pranavg5526/Reusable-Formal-Verification-of-DAG-based-Consensus" target="_blank" rel="noopener">GitHub</a>
             <a href="NFM25Slides.pdf" target="_blank" rel="noopener">Slides</a>
           </p>
@@ -224,7 +223,7 @@
           <p class="pub-authors">Guy Avni, <u>Pranav Ghorpade</u>, Shibashis Guha</p>
           <p class="pub-venue meta">CONCUR 2023 · Also published at LMCS</p>
           <p class="pub-links">
-            <a href="https://arxiv.org/pdf/2305.04096" target="_blank" rel="noopener">PDF</a>
+            <a href="https://arxiv.org/pdf/2305.04096" target="_blank" rel="noopener">Paper</a>
           </p>
         </li>
       </ol>
@@ -236,7 +235,7 @@
           <p class="pub-authors">Nathalie Bertrand, <u>Pranav Ghorpade</u>, Sasha Rubin, Bernhard Scholz, Pavle Subotić</p>
           <p class="pub-venue meta">FMBC 2024</p>
           <p class="pub-links">
-            <a href="FMBC(extended-abstract).pdf" target="_blank" rel="noopener">PDF</a>
+            <a href="FMBC(extended-abstract).pdf" target="_blank" rel="noopener">Paper</a>
           </p>
         </li>
       </ol> -->
@@ -249,7 +248,7 @@
     <li>
       <span class="course-code meta">COMP2022</span>
       <span class="course-name">Models of Computation</span>
-      <span class="meta">University of Sydney · Semester 2, 2025</span>
+      <span class="meta">University of Sydney · Semester 2, 2025 &amp; 2026</span>
       <a class="course-link" href="https://www.sydney.edu.au/units/COMP2022" target="_blank" rel="noopener">Course Page</a>
     </li>
   </ul>
